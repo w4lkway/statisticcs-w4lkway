@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-02T02:43:34.672Z",
+  "updatedAt": "2026-12-03T07:32:18.139Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-02T02:43:34.672Z"
+      "updatedAt": "2026-12-03T07:32:18.139Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-02T02:43:34.039Z"
+      "updatedAt": "2026-12-03T07:32:17.412Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1051,
+    "matches": 1052,
     "wins": 523,
-    "losses": 528,
-    "winRate": 49.76,
+    "losses": 529,
+    "winRate": 49.71,
     "ranked": {
-      "matches": 895,
-      "winRate": 49.5
+      "matches": 896,
+      "winRate": 49.44
     },
     "roles": {
       "core": 67,
@@ -183,8 +183,8 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 895,
-        "winRate": 49.5
+        "matches": 896,
+        "winRate": 49.44
       },
       {
         "name": "Обычные",
@@ -195,8 +195,8 @@
     "mode": [
       {
         "name": "All Pick",
-        "matches": 897,
-        "winRate": 49.5
+        "matches": 898,
+        "winRate": 49.44
       },
       {
         "name": "Другие",
@@ -212,8 +212,8 @@
       },
       {
         "name": "Тьма",
-        "matches": 508,
-        "winRate": 48.82
+        "matches": 509,
+        "winRate": 48.72
       }
     ],
     "region": [
@@ -276,9 +276,9 @@
       },
       {
         "name": "Pudge",
-        "matches": 31,
-        "winRate": 61.29,
-        "kda": 2.24,
+        "matches": 32,
+        "winRate": 59.38,
+        "kda": 2.14,
         "role": "sup",
         "lane": "Сложная линия"
       },
