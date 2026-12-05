@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T07:53:33.812Z",
+  "updatedAt": "2026-12-05T20:34:08.118Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-05T07:53:33.811Z"
+      "updatedAt": "2026-12-05T20:34:08.118Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-05T07:53:33.279Z"
+      "updatedAt": "2026-12-05T20:34:07.550Z"
     }
   },
   "profile": {
@@ -168,10 +168,10 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1058,
-    "wins": 525,
+    "matches": 1059,
+    "wins": 526,
     "losses": 533,
-    "winRate": 49.62,
+    "winRate": 49.67,
     "ranked": {
       "matches": 899,
       "winRate": 49.39
@@ -188,8 +188,8 @@
       },
       {
         "name": "Обычные",
-        "matches": 159,
-        "winRate": 50.94
+        "matches": 160,
+        "winRate": 51.25
       }
     ],
     "mode": [
@@ -200,15 +200,15 @@
       },
       {
         "name": "Другие",
-        "matches": 157,
-        "winRate": 50.96
+        "matches": 158,
+        "winRate": 51.27
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 549,
-        "winRate": 50.46
+        "matches": 550,
+        "winRate": 50.55
       },
       {
         "name": "Тьма",
