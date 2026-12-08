@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T08:21:30.616Z",
+  "updatedAt": "2026-12-08T02:07:04.408Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:21:30.615Z"
+      "updatedAt": "2026-12-08T02:07:04.408Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:21:30.100Z"
+      "updatedAt": "2026-12-08T02:07:03.576Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1059,
+    "matches": 1061,
     "wins": 526,
-    "losses": 533,
-    "winRate": 49.67,
+    "losses": 535,
+    "winRate": 49.58,
     "ranked": {
-      "matches": 899,
-      "winRate": 49.39
+      "matches": 901,
+      "winRate": 49.28
     },
     "roles": {
       "core": 67,
@@ -183,8 +183,8 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 899,
-        "winRate": 49.39
+        "matches": 901,
+        "winRate": 49.28
       },
       {
         "name": "Обычные",
@@ -195,8 +195,8 @@
     "mode": [
       {
         "name": "All Pick",
-        "matches": 901,
-        "winRate": 49.39
+        "matches": 903,
+        "winRate": 49.28
       },
       {
         "name": "Другие",
@@ -212,8 +212,8 @@
       },
       {
         "name": "Тьма",
-        "matches": 509,
-        "winRate": 48.72
+        "matches": 511,
+        "winRate": 48.53
       }
     ],
     "region": [
@@ -259,6 +259,14 @@
         "lane": "Лёгкая линия"
       },
       {
+        "name": "Pudge",
+        "matches": 33,
+        "winRate": 57.58,
+        "kda": 2.11,
+        "role": "sup",
+        "lane": "Сложная линия"
+      },
+      {
         "name": "Phantom Assassin",
         "matches": 33,
         "winRate": 48.48,
@@ -273,14 +281,6 @@
         "kda": 2.65,
         "role": "core",
         "lane": "Лёгкая линия"
-      },
-      {
-        "name": "Pudge",
-        "matches": 32,
-        "winRate": 59.38,
-        "kda": 2.14,
-        "role": "sup",
-        "lane": "Сложная линия"
       },
       {
         "name": "Techies",
