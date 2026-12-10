@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T11:32:07.854Z",
+  "updatedAt": "2026-12-10T03:10:50.849Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-09T11:32:07.853Z"
+      "updatedAt": "2026-12-10T03:10:50.849Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-09T11:32:07.070Z"
+      "updatedAt": "2026-12-10T03:10:50.341Z"
     }
   },
   "profile": {
@@ -17,7 +17,7 @@
   },
   "cs2": {
     "steam": {
-      "name": "w4lkway",
+      "name": "cutting wrists",
       "steamId": "76561198445993964",
       "level": 32,
       "accountAgeYears": 9,
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1063,
+    "matches": 1065,
     "wins": 527,
-    "losses": 536,
-    "winRate": 49.58,
+    "losses": 538,
+    "winRate": 49.48,
     "ranked": {
-      "matches": 903,
-      "winRate": 49.28
+      "matches": 905,
+      "winRate": 49.17
     },
     "roles": {
       "core": 67,
@@ -183,8 +183,8 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 903,
-        "winRate": 49.28
+        "matches": 905,
+        "winRate": 49.17
       },
       {
         "name": "Обычные",
@@ -195,8 +195,8 @@
     "mode": [
       {
         "name": "All Pick",
-        "matches": 905,
-        "winRate": 49.28
+        "matches": 907,
+        "winRate": 49.17
       },
       {
         "name": "Другие",
@@ -207,13 +207,13 @@
     "side": [
       {
         "name": "Свет",
-        "matches": 550,
-        "winRate": 50.55
+        "matches": 551,
+        "winRate": 50.45
       },
       {
         "name": "Тьма",
-        "matches": 513,
-        "winRate": 48.54
+        "matches": 514,
+        "winRate": 48.44
       }
     ],
     "region": [
