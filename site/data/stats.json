@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11T15:13:47.341Z",
+  "updatedAt": "2026-12-12T09:39:42.783Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-11T15:13:47.341Z"
+      "updatedAt": "2026-12-12T09:39:42.782Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-11T15:13:46.466Z"
+      "updatedAt": "2026-12-12T09:39:42.261Z"
     }
   },
   "profile": {
@@ -168,10 +168,10 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1066,
-    "wins": 528,
-    "losses": 538,
-    "winRate": 49.53,
+    "matches": 1074,
+    "wins": 529,
+    "losses": 545,
+    "winRate": 49.26,
     "ranked": {
       "matches": 906,
       "winRate": 49.23
@@ -188,8 +188,8 @@
       },
       {
         "name": "Обычные",
-        "matches": 160,
-        "winRate": 51.25
+        "matches": 168,
+        "winRate": 49.4
       }
     ],
     "mode": [
@@ -200,20 +200,20 @@
       },
       {
         "name": "Другие",
-        "matches": 158,
-        "winRate": 51.27
+        "matches": 166,
+        "winRate": 49.4
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 551,
-        "winRate": 50.45
+        "matches": 558,
+        "winRate": 50
       },
       {
         "name": "Тьма",
-        "matches": 515,
-        "winRate": 48.54
+        "matches": 516,
+        "winRate": 48.45
       }
     ],
     "region": [
@@ -291,6 +291,14 @@
         "lane": "Средняя линия"
       },
       {
+        "name": "Ursa",
+        "matches": 22,
+        "winRate": 59.09,
+        "kda": 2.98,
+        "role": "core",
+        "lane": "Средняя линия"
+      },
+      {
         "name": "Legion Commander",
         "matches": 22,
         "winRate": 68.18,
@@ -303,14 +311,6 @@
         "matches": 21,
         "winRate": 47.62,
         "kda": 2.76,
-        "role": "core",
-        "lane": "Средняя линия"
-      },
-      {
-        "name": "Ursa",
-        "matches": 21,
-        "winRate": 61.9,
-        "kda": 3.08,
         "role": "core",
         "lane": "Средняя линия"
       }
