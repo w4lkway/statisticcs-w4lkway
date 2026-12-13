@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-12T09:39:42.783Z",
+  "updatedAt": "2026-12-13T04:32:32.044Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-12T09:39:42.782Z"
+      "updatedAt": "2026-12-13T04:32:32.043Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-12T09:39:42.261Z"
+      "updatedAt": "2026-12-13T04:32:31.509Z"
     }
   },
   "profile": {
@@ -168,10 +168,10 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1074,
-    "wins": 529,
-    "losses": 545,
-    "winRate": 49.26,
+    "matches": 1085,
+    "wins": 531,
+    "losses": 554,
+    "winRate": 48.94,
     "ranked": {
       "matches": 906,
       "winRate": 49.23
@@ -188,8 +188,8 @@
       },
       {
         "name": "Обычные",
-        "matches": 168,
-        "winRate": 49.4
+        "matches": 179,
+        "winRate": 47.49
       }
     ],
     "mode": [
@@ -200,15 +200,15 @@
       },
       {
         "name": "Другие",
-        "matches": 166,
-        "winRate": 49.4
+        "matches": 177,
+        "winRate": 47.46
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 558,
-        "winRate": 50
+        "matches": 569,
+        "winRate": 49.38
       },
       {
         "name": "Тьма",
@@ -283,6 +283,14 @@
         "lane": "Лёгкая линия"
       },
       {
+        "name": "Sniper",
+        "matches": 28,
+        "winRate": 35.71,
+        "kda": 1.6,
+        "role": "core",
+        "lane": "Средняя линия"
+      },
+      {
         "name": "Techies",
         "matches": 28,
         "winRate": 39.29,
@@ -291,26 +299,18 @@
         "lane": "Средняя линия"
       },
       {
-        "name": "Ursa",
-        "matches": 22,
-        "winRate": 59.09,
-        "kda": 2.98,
-        "role": "core",
-        "lane": "Средняя линия"
-      },
-      {
         "name": "Legion Commander",
-        "matches": 22,
-        "winRate": 68.18,
-        "kda": 3.04,
+        "matches": 23,
+        "winRate": 65.22,
+        "kda": 2.92,
         "role": "core",
         "lane": "Сложная линия"
       },
       {
-        "name": "Morphling",
-        "matches": 21,
-        "winRate": 47.62,
-        "kda": 2.76,
+        "name": "Ursa",
+        "matches": 22,
+        "winRate": 59.09,
+        "kda": 2.98,
         "role": "core",
         "lane": "Средняя линия"
       }
