@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T12:52:54.739Z",
+  "updatedAt": "2026-12-18T22:03:14.935Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-18T12:52:54.739Z"
+      "updatedAt": "2026-12-18T22:03:14.934Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-18T12:52:54.189Z"
+      "updatedAt": "2026-12-18T22:03:14.296Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1091,
-    "wins": 533,
-    "losses": 558,
-    "winRate": 48.85,
+    "matches": 1093,
+    "wins": 534,
+    "losses": 559,
+    "winRate": 48.86,
     "ranked": {
-      "matches": 906,
-      "winRate": 49.23
+      "matches": 907,
+      "winRate": 49.28
     },
     "roles": {
       "core": 67,
@@ -183,37 +183,37 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 906,
-        "winRate": 49.23
+        "matches": 907,
+        "winRate": 49.28
       },
       {
         "name": "Обычные",
-        "matches": 185,
-        "winRate": 47.03
+        "matches": 186,
+        "winRate": 46.77
       }
     ],
     "mode": [
       {
         "name": "All Pick",
-        "matches": 908,
-        "winRate": 49.23
+        "matches": 909,
+        "winRate": 49.28
       },
       {
         "name": "Другие",
-        "matches": 183,
-        "winRate": 46.99
+        "matches": 184,
+        "winRate": 46.74
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 574,
-        "winRate": 49.13
+        "matches": 575,
+        "winRate": 49.04
       },
       {
         "name": "Тьма",
-        "matches": 517,
-        "winRate": 48.55
+        "matches": 518,
+        "winRate": 48.65
       }
     ],
     "region": [
@@ -236,8 +236,8 @@
     "heroes": [
       {
         "name": "Earthshaker",
-        "matches": 95,
-        "winRate": 54.74,
+        "matches": 96,
+        "winRate": 55.21,
         "kda": 3.15,
         "role": "core",
         "lane": "Средняя линия"
@@ -284,9 +284,9 @@
       },
       {
         "name": "Sniper",
-        "matches": 30,
-        "winRate": 36.67,
-        "kda": 1.49,
+        "matches": 31,
+        "winRate": 35.48,
+        "kda": 1.39,
         "role": "core",
         "lane": "Средняя линия"
       },
