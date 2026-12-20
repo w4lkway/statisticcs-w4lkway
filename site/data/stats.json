@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T12:25:56.966Z",
+  "updatedAt": "2026-12-20T21:39:52.311Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-20T12:25:56.966Z"
+      "updatedAt": "2026-12-20T21:39:52.311Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-20T12:25:56.478Z"
+      "updatedAt": "2026-12-20T21:39:51.847Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1095,
-    "wins": 535,
-    "losses": 560,
-    "winRate": 48.86,
+    "matches": 1098,
+    "wins": 537,
+    "losses": 561,
+    "winRate": 48.91,
     "ranked": {
-      "matches": 909,
-      "winRate": 49.28
+      "matches": 910,
+      "winRate": 49.34
     },
     "roles": {
       "core": 67,
@@ -183,37 +183,37 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 909,
-        "winRate": 49.28
+        "matches": 910,
+        "winRate": 49.34
       },
       {
         "name": "Обычные",
-        "matches": 186,
-        "winRate": 46.77
+        "matches": 188,
+        "winRate": 46.81
       }
     ],
     "mode": [
       {
         "name": "All Pick",
-        "matches": 911,
-        "winRate": 49.29
+        "matches": 912,
+        "winRate": 49.34
       },
       {
         "name": "Другие",
-        "matches": 184,
-        "winRate": 46.74
+        "matches": 186,
+        "winRate": 46.77
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 576,
+        "matches": 578,
         "winRate": 48.96
       },
       {
         "name": "Тьма",
-        "matches": 519,
-        "winRate": 48.75
+        "matches": 520,
+        "winRate": 48.85
       }
     ],
     "region": [
@@ -284,9 +284,9 @@
       },
       {
         "name": "Sniper",
-        "matches": 31,
-        "winRate": 35.48,
-        "kda": 1.39,
+        "matches": 32,
+        "winRate": 37.5,
+        "kda": 1.36,
         "role": "core",
         "lane": "Средняя линия"
       },
