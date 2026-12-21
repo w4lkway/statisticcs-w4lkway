@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-21T05:46:06.991Z",
+  "updatedAt": "2026-12-21T15:31:11.214Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-21T05:46:06.991Z"
+      "updatedAt": "2026-12-21T15:31:11.214Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-21T05:46:06.555Z"
+      "updatedAt": "2026-12-21T15:31:10.543Z"
     }
   },
   "profile": {
