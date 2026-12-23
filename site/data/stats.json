@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T06:06:37.761Z",
+  "updatedAt": "2026-12-23T13:54:35.314Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-23T06:06:37.761Z"
+      "updatedAt": "2026-12-23T13:54:35.313Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-23T06:06:37.235Z"
+      "updatedAt": "2026-12-23T13:54:34.565Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1098,
-    "wins": 537,
-    "losses": 561,
-    "winRate": 48.91,
+    "matches": 1103,
+    "wins": 540,
+    "losses": 563,
+    "winRate": 48.96,
     "ranked": {
-      "matches": 910,
-      "winRate": 49.34
+      "matches": 911,
+      "winRate": 49.4
     },
     "roles": {
       "core": 67,
@@ -183,32 +183,32 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 910,
-        "winRate": 49.34
+        "matches": 911,
+        "winRate": 49.4
       },
       {
         "name": "Обычные",
-        "matches": 188,
-        "winRate": 46.81
+        "matches": 192,
+        "winRate": 46.88
       }
     ],
     "mode": [
       {
         "name": "All Pick",
-        "matches": 912,
-        "winRate": 49.34
+        "matches": 913,
+        "winRate": 49.4
       },
       {
         "name": "Другие",
-        "matches": 186,
-        "winRate": 46.77
+        "matches": 190,
+        "winRate": 46.84
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 578,
-        "winRate": 48.96
+        "matches": 583,
+        "winRate": 49.06
       },
       {
         "name": "Тьма",
@@ -267,6 +267,14 @@
         "lane": "Сложная линия"
       },
       {
+        "name": "Sniper",
+        "matches": 33,
+        "winRate": 39.39,
+        "kda": 1.33,
+        "role": "core",
+        "lane": "Средняя линия"
+      },
+      {
         "name": "Phantom Assassin",
         "matches": 33,
         "winRate": 48.48,
@@ -281,14 +289,6 @@
         "kda": 2.65,
         "role": "core",
         "lane": "Лёгкая линия"
-      },
-      {
-        "name": "Sniper",
-        "matches": 32,
-        "winRate": 37.5,
-        "kda": 1.36,
-        "role": "core",
-        "lane": "Средняя линия"
       },
       {
         "name": "Techies",
