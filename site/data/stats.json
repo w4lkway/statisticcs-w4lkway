@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T13:58:58.809Z",
+  "updatedAt": "2026-12-24T22:59:13.143Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-24T13:58:58.809Z"
+      "updatedAt": "2026-12-24T22:59:13.143Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-24T13:58:58.227Z"
+      "updatedAt": "2026-12-24T22:59:12.613Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1103,
+    "matches": 1107,
     "wins": 540,
-    "losses": 563,
-    "winRate": 48.96,
+    "losses": 567,
+    "winRate": 48.78,
     "ranked": {
-      "matches": 911,
-      "winRate": 49.4
+      "matches": 913,
+      "winRate": 49.29
     },
     "roles": {
       "core": 67,
@@ -183,37 +183,37 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 911,
-        "winRate": 49.4
+        "matches": 913,
+        "winRate": 49.29
       },
       {
         "name": "Обычные",
-        "matches": 192,
-        "winRate": 46.88
+        "matches": 194,
+        "winRate": 46.39
       }
     ],
     "mode": [
       {
         "name": "All Pick",
-        "matches": 913,
-        "winRate": 49.4
+        "matches": 915,
+        "winRate": 49.29
       },
       {
         "name": "Другие",
-        "matches": 190,
-        "winRate": 46.84
+        "matches": 192,
+        "winRate": 46.35
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 583,
-        "winRate": 49.06
+        "matches": 586,
+        "winRate": 48.81
       },
       {
         "name": "Тьма",
-        "matches": 520,
-        "winRate": 48.85
+        "matches": 521,
+        "winRate": 48.75
       }
     ],
     "region": [
@@ -259,20 +259,20 @@
         "lane": "Лёгкая линия"
       },
       {
+        "name": "Sniper",
+        "matches": 35,
+        "winRate": 37.14,
+        "kda": 1.3,
+        "role": "core",
+        "lane": "Средняя линия"
+      },
+      {
         "name": "Pudge",
         "matches": 34,
         "winRate": 58.82,
         "kda": 2.12,
         "role": "sup",
         "lane": "Сложная линия"
-      },
-      {
-        "name": "Sniper",
-        "matches": 33,
-        "winRate": 39.39,
-        "kda": 1.33,
-        "role": "core",
-        "lane": "Средняя линия"
       },
       {
         "name": "Phantom Assassin",
