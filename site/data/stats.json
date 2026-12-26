@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T05:58:59.190Z",
+  "updatedAt": "2026-12-26T13:14:01.977Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-26T05:58:59.190Z"
+      "updatedAt": "2026-12-26T13:14:01.977Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-26T05:58:58.253Z"
+      "updatedAt": "2026-12-26T13:14:01.220Z"
     }
   },
   "profile": {
@@ -92,15 +92,15 @@
     "weaponKills": [
       {
         "name": "AWP",
-        "kills": 4758
+        "kills": 4763
       },
       {
         "name": "AK-47",
-        "kills": 4555
+        "kills": 4558
       },
       {
         "name": "M4A1",
-        "kills": 3253
+        "kills": 3265
       },
       {
         "name": "Desert Eagle",
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1107,
-    "wins": 540,
+    "matches": 1108,
+    "wins": 541,
     "losses": 567,
-    "winRate": 48.78,
+    "winRate": 48.83,
     "ranked": {
-      "matches": 913,
-      "winRate": 49.29
+      "matches": 914,
+      "winRate": 49.34
     },
     "roles": {
       "core": 67,
@@ -183,8 +183,8 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 913,
-        "winRate": 49.29
+        "matches": 914,
+        "winRate": 49.34
       },
       {
         "name": "Обычные",
@@ -195,8 +195,8 @@
     "mode": [
       {
         "name": "All Pick",
-        "matches": 915,
-        "winRate": 49.29
+        "matches": 916,
+        "winRate": 49.34
       },
       {
         "name": "Другие",
@@ -212,8 +212,8 @@
       },
       {
         "name": "Тьма",
-        "matches": 521,
-        "winRate": 48.75
+        "matches": 522,
+        "winRate": 48.85
       }
     ],
     "region": [
@@ -244,9 +244,9 @@
       },
       {
         "name": "Shadow Fiend",
-        "matches": 48,
-        "winRate": 45.83,
-        "kda": 2.48,
+        "matches": 49,
+        "winRate": 46.94,
+        "kda": 2.52,
         "role": "core",
         "lane": "Средняя линия"
       },
