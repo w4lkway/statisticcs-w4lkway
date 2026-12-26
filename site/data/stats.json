@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T13:14:01.977Z",
+  "updatedAt": "2026-12-26T21:55:13.197Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-26T13:14:01.977Z"
+      "updatedAt": "2026-12-26T21:55:13.197Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-26T13:14:01.220Z"
+      "updatedAt": "2026-12-26T21:55:12.451Z"
     }
   },
   "profile": {
@@ -168,10 +168,10 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1108,
+    "matches": 1113,
     "wins": 541,
-    "losses": 567,
-    "winRate": 48.83,
+    "losses": 572,
+    "winRate": 48.61,
     "ranked": {
       "matches": 914,
       "winRate": 49.34
@@ -188,8 +188,8 @@
       },
       {
         "name": "Обычные",
-        "matches": 194,
-        "winRate": 46.39
+        "matches": 199,
+        "winRate": 45.23
       }
     ],
     "mode": [
@@ -200,15 +200,15 @@
       },
       {
         "name": "Другие",
-        "matches": 192,
-        "winRate": 46.35
+        "matches": 197,
+        "winRate": 45.18
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 586,
-        "winRate": 48.81
+        "matches": 591,
+        "winRate": 48.39
       },
       {
         "name": "Тьма",
@@ -260,9 +260,9 @@
       },
       {
         "name": "Sniper",
-        "matches": 35,
-        "winRate": 37.14,
-        "kda": 1.3,
+        "matches": 36,
+        "winRate": 36.11,
+        "kda": 1.29,
         "role": "core",
         "lane": "Средняя линия"
       },
@@ -300,9 +300,9 @@
       },
       {
         "name": "Legion Commander",
-        "matches": 24,
-        "winRate": 62.5,
-        "kda": 2.78,
+        "matches": 27,
+        "winRate": 55.56,
+        "kda": 2.59,
         "role": "core",
         "lane": "Сложная линия"
       },
