@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T21:55:13.197Z",
+  "updatedAt": "2026-12-27T05:51:40.315Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-26T21:55:13.197Z"
+      "updatedAt": "2026-12-27T05:51:40.314Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-26T21:55:12.451Z"
+      "updatedAt": "2026-12-27T05:51:39.790Z"
     }
   },
   "profile": {
@@ -168,10 +168,10 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1113,
+    "matches": 1114,
     "wins": 541,
-    "losses": 572,
-    "winRate": 48.61,
+    "losses": 573,
+    "winRate": 48.56,
     "ranked": {
       "matches": 914,
       "winRate": 49.34
@@ -188,8 +188,8 @@
       },
       {
         "name": "Обычные",
-        "matches": 199,
-        "winRate": 45.23
+        "matches": 200,
+        "winRate": 45
       }
     ],
     "mode": [
@@ -200,15 +200,15 @@
       },
       {
         "name": "Другие",
-        "matches": 197,
-        "winRate": 45.18
+        "matches": 198,
+        "winRate": 44.95
       }
     ],
     "side": [
       {
         "name": "Свет",
-        "matches": 591,
-        "winRate": 48.39
+        "matches": 592,
+        "winRate": 48.31
       },
       {
         "name": "Тьма",
@@ -251,20 +251,20 @@
         "lane": "Средняя линия"
       },
       {
+        "name": "Sniper",
+        "matches": 37,
+        "winRate": 35.14,
+        "kda": 1.24,
+        "role": "core",
+        "lane": "Средняя линия"
+      },
+      {
         "name": "Anti-Mage",
         "matches": 36,
         "winRate": 50,
         "kda": 3.08,
         "role": "core",
         "lane": "Лёгкая линия"
-      },
-      {
-        "name": "Sniper",
-        "matches": 36,
-        "winRate": 36.11,
-        "kda": 1.29,
-        "role": "core",
-        "lane": "Средняя линия"
       },
       {
         "name": "Pudge",
