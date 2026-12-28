@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-28T06:44:40.634Z",
+  "updatedAt": "2026-12-28T22:32:55.040Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-28T06:44:40.633Z"
+      "updatedAt": "2026-12-28T22:32:55.040Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-28T06:44:39.776Z"
+      "updatedAt": "2026-12-28T22:32:54.293Z"
     }
   },
   "profile": {
@@ -21,7 +21,7 @@
       "steamId": "76561198445993964",
       "level": 32,
       "accountAgeYears": 9,
-      "playtimeHours": 1129
+      "playtimeHours": 1130
     },
     "faceit": {
       "nickname": "w4lkway",
