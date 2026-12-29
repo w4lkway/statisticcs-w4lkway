@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-28T22:32:55.040Z",
+  "updatedAt": "2026-12-29T07:14:43.221Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-28T22:32:55.040Z"
+      "updatedAt": "2026-12-29T07:14:43.221Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-28T22:32:54.293Z"
+      "updatedAt": "2026-12-29T07:14:42.757Z"
     }
   },
   "profile": {
@@ -21,7 +21,7 @@
       "steamId": "76561198445993964",
       "level": 32,
       "accountAgeYears": 9,
-      "playtimeHours": 1130
+      "playtimeHours": 1131
     },
     "faceit": {
       "nickname": "w4lkway",
@@ -92,15 +92,15 @@
     "weaponKills": [
       {
         "name": "AWP",
-        "kills": 4763
+        "kills": 4766
       },
       {
         "name": "AK-47",
-        "kills": 4558
+        "kills": 4569
       },
       {
         "name": "M4A1",
-        "kills": 3265
+        "kills": 3284
       },
       {
         "name": "Desert Eagle",
@@ -108,7 +108,7 @@
       },
       {
         "name": "P2000",
-        "kills": 1503
+        "kills": 1505
       }
     ],
     "weaponHs": [
