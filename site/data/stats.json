@@ -1,13 +1,14 @@
 {
-  "updatedAt": "2026-12-29T07:14:43.221Z",
+  "updatedAt": "2026-12-29T20:01:45.595Z",
   "sources": {
     "opendota": {
-      "ok": true,
-      "updatedAt": "2026-12-29T07:14:43.221Z"
+      "ok": false,
+      "updatedAt": "2026-12-29T07:14:43.221Z",
+      "error": "HTTP 500 https://api.opendota.com/api/players/485728236/wl {\"error\":\"Internal Server Error\"}"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-29T07:14:42.757Z"
+      "updatedAt": "2026-12-29T20:01:22.149Z"
     }
   },
   "profile": {
