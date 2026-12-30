@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T06:37:25.046Z",
+  "updatedAt": "2026-12-30T23:44:28.452Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2026-12-30T06:37:25.046Z"
+      "updatedAt": "2026-12-30T23:44:28.451Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2026-12-30T06:37:24.550Z"
+      "updatedAt": "2026-12-30T23:44:27.908Z"
     }
   },
   "profile": {
@@ -21,7 +21,7 @@
       "steamId": "76561198445993964",
       "level": 32,
       "accountAgeYears": 9,
-      "playtimeHours": 1131
+      "playtimeHours": 1132
     },
     "faceit": {
       "nickname": "w4lkway",
@@ -92,15 +92,15 @@
     "weaponKills": [
       {
         "name": "AWP",
-        "kills": 4766
+        "kills": 4768
       },
       {
         "name": "AK-47",
-        "kills": 4569
+        "kills": 4573
       },
       {
         "name": "M4A1",
-        "kills": 3284
+        "kills": 3288
       },
       {
         "name": "Desert Eagle",
@@ -168,10 +168,10 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1114,
-    "wins": 541,
+    "matches": 1115,
+    "wins": 542,
     "losses": 573,
-    "winRate": 48.56,
+    "winRate": 48.61,
     "ranked": {
       "matches": 914,
       "winRate": 49.34
@@ -188,8 +188,8 @@
       },
       {
         "name": "Обычные",
-        "matches": 200,
-        "winRate": 45
+        "matches": 201,
+        "winRate": 45.27
       }
     ],
     "mode": [
@@ -200,8 +200,8 @@
       },
       {
         "name": "Другие",
-        "matches": 198,
-        "winRate": 44.95
+        "matches": 199,
+        "winRate": 45.23
       }
     ],
     "side": [
@@ -212,8 +212,8 @@
       },
       {
         "name": "Тьма",
-        "matches": 522,
-        "winRate": 48.85
+        "matches": 523,
+        "winRate": 48.95
       }
     ],
     "region": [
