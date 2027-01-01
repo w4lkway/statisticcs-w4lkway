@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T07:00:35.936Z",
+  "updatedAt": "2027-01-01T19:55:21.316Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2027-01-01T07:00:35.936Z"
+      "updatedAt": "2027-01-01T19:55:21.316Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2027-01-01T07:00:35.438Z"
+      "updatedAt": "2027-01-01T19:55:20.493Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1115,
-    "wins": 542,
+    "matches": 1116,
+    "wins": 543,
     "losses": 573,
-    "winRate": 48.61,
+    "winRate": 48.66,
     "ranked": {
-      "matches": 914,
-      "winRate": 49.34
+      "matches": 915,
+      "winRate": 49.4
     },
     "roles": {
       "core": 67,
@@ -183,8 +183,8 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 914,
-        "winRate": 49.34
+        "matches": 915,
+        "winRate": 49.4
       },
       {
         "name": "Обычные",
@@ -195,8 +195,8 @@
     "mode": [
       {
         "name": "All Pick",
-        "matches": 916,
-        "winRate": 49.34
+        "matches": 917,
+        "winRate": 49.4
       },
       {
         "name": "Другие",
@@ -212,8 +212,8 @@
       },
       {
         "name": "Тьма",
-        "matches": 523,
-        "winRate": 48.95
+        "matches": 524,
+        "winRate": 49.05
       }
     ],
     "region": [
@@ -291,20 +291,20 @@
         "lane": "Лёгкая линия"
       },
       {
+        "name": "Legion Commander",
+        "matches": 28,
+        "winRate": 57.14,
+        "kda": 2.67,
+        "role": "core",
+        "lane": "Сложная линия"
+      },
+      {
         "name": "Techies",
         "matches": 28,
         "winRate": 39.29,
         "kda": 1.75,
         "role": "sup",
         "lane": "Средняя линия"
-      },
-      {
-        "name": "Legion Commander",
-        "matches": 27,
-        "winRate": 55.56,
-        "kda": 2.59,
-        "role": "core",
-        "lane": "Сложная линия"
       },
       {
         "name": "Ursa",
