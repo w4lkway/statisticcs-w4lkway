@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T19:55:21.316Z",
+  "updatedAt": "2027-01-02T06:30:49.412Z",
   "sources": {
     "opendota": {
       "ok": true,
-      "updatedAt": "2027-01-01T19:55:21.316Z"
+      "updatedAt": "2027-01-02T06:30:49.411Z"
     },
     "steam": {
       "ok": true,
-      "updatedAt": "2027-01-01T19:55:20.493Z"
+      "updatedAt": "2027-01-02T06:30:48.840Z"
     }
   },
   "profile": {
@@ -168,13 +168,13 @@
   },
   "dota": {
     "profileName": "211",
-    "matches": 1116,
+    "matches": 1119,
     "wins": 543,
-    "losses": 573,
-    "winRate": 48.66,
+    "losses": 576,
+    "winRate": 48.53,
     "ranked": {
-      "matches": 915,
-      "winRate": 49.4
+      "matches": 918,
+      "winRate": 49.24
     },
     "roles": {
       "core": 67,
@@ -183,8 +183,8 @@
     "lobby": [
       {
         "name": "Рейтинговые",
-        "matches": 915,
-        "winRate": 49.4
+        "matches": 918,
+        "winRate": 49.24
       },
       {
         "name": "Обычные",
@@ -195,8 +195,8 @@
     "mode": [
       {
         "name": "All Pick",
-        "matches": 917,
-        "winRate": 49.4
+        "matches": 920,
+        "winRate": 49.24
       },
       {
         "name": "Другие",
@@ -207,13 +207,13 @@
     "side": [
       {
         "name": "Свет",
-        "matches": 592,
-        "winRate": 48.31
+        "matches": 593,
+        "winRate": 48.23
       },
       {
         "name": "Тьма",
-        "matches": 524,
-        "winRate": 49.05
+        "matches": 526,
+        "winRate": 48.86
       }
     ],
     "region": [
@@ -291,20 +291,20 @@
         "lane": "Лёгкая линия"
       },
       {
+        "name": "Techies",
+        "matches": 29,
+        "winRate": 37.93,
+        "kda": 1.75,
+        "role": "sup",
+        "lane": "Средняя линия"
+      },
+      {
         "name": "Legion Commander",
         "matches": 28,
         "winRate": 57.14,
         "kda": 2.67,
         "role": "core",
         "lane": "Сложная линия"
-      },
-      {
-        "name": "Techies",
-        "matches": 28,
-        "winRate": 39.29,
-        "kda": 1.75,
-        "role": "sup",
-        "lane": "Средняя линия"
       },
       {
         "name": "Ursa",
